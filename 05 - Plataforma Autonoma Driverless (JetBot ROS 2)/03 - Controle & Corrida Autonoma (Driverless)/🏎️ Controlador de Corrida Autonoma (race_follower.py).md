@@ -23,7 +23,7 @@ tags:
 
 ## 🎯 Objetivo e Topologia do Nó
 
-O nó [gazebo_gz/scripts/race_follower.py](file:///home/lucaschristen/Documentos/jetbot_ros-master/gazebo_gz/scripts/race_follower.py) foi desenvolvido para vencer a prova dinâmica de pista fechada desconhecida (ambientes delimitados por paredes ou cones dos dois lados com aberturas intencionais):
+O nó [gazebo_gz/scripts/race_follower.py](file:///home/lucaschristen/dev/ros2_ws/src/jetbot_ros/gazebo_gz/scripts/race_follower.py) foi desenvolvido para vencer a prova dinâmica de pista fechada desconhecida (ambientes delimitados por paredes ou cones dos dois lados com aberturas intencionais):
 
 ```mermaid
 graph TD

@@ -25,7 +25,7 @@ tags:
 
 Enquanto o Gazebo utiliza o plugin de software `DiffDrive`, o robô físico JetBot (equipado com um módulo NVIDIA Jetson Nano / Orin Nano) controla seus motores elétricos através de shields de expansão (**Motor HATs**) conectados ao barramento **I2C-1**.
 
-O módulo [jetbot_ros/motors.py](file:///home/lucaschristen/Documentos/jetbot_ros-master/jetbot_ros/motors.py) define a classe abstrata base `MotorController`, padronizando a conversão cinemática de mensagens ROS 2 `geometry_msgs/Twist` para comandos físicos de modulação por largura de pulso (**PWM**).
+O módulo [jetbot_ros/motors.py](file:///home/lucaschristen/dev/ros2_ws/src/jetbot_ros/jetbot_ros/motors.py) define a classe abstrata base `MotorController`, padronizando a conversão cinemática de mensagens ROS 2 `geometry_msgs/Twist` para comandos físicos de modulação por largura de pulso (**PWM**).
 
 ---
 
@@ -86,7 +86,7 @@ ros2 param set /jetbot/motors left_trim 0.05
 
 ## 📟 Display de Diagnóstico OLED SSD1306 (`oled.py`)
 
-O robô embarca uma tela OLED monocromática de $128 \times 32$ pixels ([oled.py](file:///home/lucaschristen/Documentos/jetbot_ros-master/jetbot_ros/oled.py)) acionada pelo barramento I2C:
+O robô embarca uma tela OLED monocromática de $128 \times 32$ pixels ([oled.py](file:///home/lucaschristen/dev/ros2_ws/src/jetbot_ros/jetbot_ros/oled.py)) acionada pelo barramento I2C:
 * Exibe o endereço IP da interface de rede Wi-Fi (`wlan0`) para permitir conexão SSH nos boxes sem monitor externo.
 * Monitora o uso percentual de memória RAM e CPU do Jetson.
 * Indica o status do nó ROS 2 de tração e modo de segurança.

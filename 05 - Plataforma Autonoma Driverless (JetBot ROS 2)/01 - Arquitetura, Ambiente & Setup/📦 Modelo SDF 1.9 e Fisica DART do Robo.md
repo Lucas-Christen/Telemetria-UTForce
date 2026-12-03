@@ -8,7 +8,7 @@ documento: "Modelo SDF 1.9 e Física DART do Robô"
 autor: "Lucas Fernandes Christen"
 tags:
   - sdf
-  - cinemática
+  - cinematica
   - dart-physics
   - gazebo-harmonic
   - sensores
@@ -23,7 +23,7 @@ tags:
 
 ## 📐 Estrutura Cinemática do JetBot
 
-O robô móvel é modelado através da especificação [model.sdf](file:///home/lucaschristen/Documentos/jetbot_ros-master/gazebo_gz/models/jetbot/model.sdf) sob o formato **SDF 1.9**. O sistema mecânico adota a configuração clássica de **tração diferencial com rodízio traseiro passivo (Caster Ball)**:
+O robô móvel é modelado através da especificação [model.sdf](file:///home/lucaschristen/dev/ros2_ws/src/jetbot_ros/gazebo_gz/models/jetbot/model.sdf) sob o formato **SDF 1.9**. O sistema mecânico adota a configuração clássica de **tração diferencial com rodízio traseiro passivo (Caster Ball)**:
 
 ```mermaid
 graph TD

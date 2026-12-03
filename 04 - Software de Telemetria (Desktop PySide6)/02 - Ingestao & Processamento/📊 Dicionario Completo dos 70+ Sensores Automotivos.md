@@ -23,7 +23,7 @@ tags:
 
 ## 🧭 Visão Estrutural por Subsistemas
 
-As variáveis de telemetria processadas pelo [data_simulator.py](file:///home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE/data/data_simulator.py) e [sensor_selection.py](file:///home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE/gui/sensor_selection.py) cobrem integralmente as demandas de engenharia de pista da Fórmula SAE:
+As variáveis de telemetria processadas pelo [data_simulator.py](file:///home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE/data/data_simulator.py) e [sensor_selection.py](file:///home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE/gui/sensor_selection.py) cobrem integralmente as demandas de engenharia de pista da Fórmula SAE:
 
 ```mermaid
 graph TD

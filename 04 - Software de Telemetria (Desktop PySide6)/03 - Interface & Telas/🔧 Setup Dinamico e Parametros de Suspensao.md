@@ -24,7 +24,7 @@ tags:
 
 Em uma competição de Fórmula SAE, o piloto só atinge o limite do protótipo se o acerto mecânico (*setup*) estiver perfeitamente casado com o asfalto, a temperatura da pista e a velocidade média do traçado.
 
-O módulo [SetupView](file:///home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE/gui/setup_view.py) atua como a planilha inteligente de calibração do engenheiro de chassis, permitindo correlacionar alterações de regulagem com os tempos de volta registrados.
+O módulo [SetupView](file:///home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE/gui/setup_view.py) atua como a planilha inteligente de calibração do engenheiro de chassis, permitindo correlacionar alterações de regulagem com os tempos de volta registrados.
 
 ---
 

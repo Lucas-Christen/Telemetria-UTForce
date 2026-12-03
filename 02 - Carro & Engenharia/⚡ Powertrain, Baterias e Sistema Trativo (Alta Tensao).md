@@ -84,5 +84,15 @@ O acumulador é o coração do carro elétrico e exige contenção blindada à p
 * **Frenagem Regenerativa (*Regen*):** Em desaceleração, o motor atua como gerador, convertendo energia cinética de volta em energia química nas baterias, poupando os freios mecânicos e garantindo pontuação máxima na prova de Eficiência Energética.
 
 ---
+## 🔌 5. Documentação Detalhada de Fiação & Chicotes (WTE300 + CVW300 + Orion BMS 24c)
+
+* 📘 [[00 - Documentacao Eletrica e Chicotes (WTE300 + CVW300 + Orion 24c)|Índice da Documentação Elétrica e Padrão de Cores]]
+* ⚡ [[01 - Alta Tensao (2x Modulos 10S 10P, HVD, AIRs, CVW300 e WTE300)|01 — Alta Tensão (2x Módulos 10S 10P + HVD + CVW300 + WTE300)]]
+* 🛡️ [[02 - Circuito de Shutdown (SDC)|02 — Circuito de Shutdown (SDC)]]
+* 🔌 [[03 - Sinais, Rede CAN, Encoder WTE300 e PTC (XC9, XC10 e Orion Main IO)|03 — Sinais, Rede CAN, Encoder WTE300 e PTC]]
+* 🔋 [[04 - Cell Taps 2x 10S no Orion BMS 24 Celulas e Termistores|04 — Cell Taps 2x 10S no Orion BMS 24 Células]]
+* 📚 [[05 - Manuais e Referencias Tecnicas Consultadas|05 — Manuais e Referências Técnicas Consultadas]]
+
+---
 * 🔗 Voltar para a [[🏎️ UTForce E-Racing - Visao Geral|Visão Geral da UTForce]]
 * 🔗 Ver [[📡 Telemetria, Sensores e Aquisicao de Dados|Telemetria e Aquisição de Dados]]

@@ -1,5 +1,5 @@
 ---
-tipo: guia-oficial
+tipo: nota-tecnica
 area: faculdade
 projeto: "UTForce E-Racing"
 modulo: "01 - Equipe & Gestão"

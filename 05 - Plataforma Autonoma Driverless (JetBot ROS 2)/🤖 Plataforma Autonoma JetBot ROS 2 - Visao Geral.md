@@ -32,7 +32,7 @@ tags:
 ## 📌 Identificação do Projeto & Repositório
 
 * **Autor & Mantenedor:** Lucas Fernandes Christen
-* **Repositório Local:** [jetbot_ros-master](file:///home/lucaschristen/Documentos/jetbot_ros-master)
+* **Repositório Local:** [jetbot_ros-master](file:///home/lucaschristen/dev/ros2_ws/src/jetbot_ros)
 * **Ambiente de Homologação:** Kubuntu 24.04 LTS com ROS 2 Jazzy Jalisco e Gazebo Harmonic 8.11 (`ros-jazzy-ros-gz`).
 * **Upstream de Origem:** Baseado na arquitetura NVIDIA `dusty-nv/jetbot_ros` (fork `ItamarIliuk`), profundamente refatorado e modernizado por Lucas Christen para superar as descontinuações do Gazebo Classic 11 e migrar integralmente para o **Gazebo Harmonic (GZ Sim)** com novos plugins de física e ponte ROS 2.
 * **Propósito de Engenharia:** Servir como o **banco de testes de software e controle reativo para o monoposto Formula Driverless da UTForce**, permitindo validar algoritmos de percepção de paredes/cones, SLAM, Follow-the-Gap e aprendizado de perfil de velocidade antes de embarcar no carro real.
@@ -124,7 +124,7 @@ graph TD
 
 ```bash
 # 1. Navegar até a raiz da plataforma
-cd "/home/lucaschristen/Documentos/jetbot_ros-master"
+cd "/home/lucaschristen/dev/ros2_ws/src/jetbot_ros"
 
 # 2. Carregar o ambiente do ROS 2 Jazzy
 source /opt/ros/jazzy/setup.bash

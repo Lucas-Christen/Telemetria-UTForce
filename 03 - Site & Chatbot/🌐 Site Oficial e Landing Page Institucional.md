@@ -21,7 +21,7 @@ Especificação da plataforma web institucional da equipe, construída com **Rea
 
 ## 📌 1. Repositório & Stack Tecnológica
 
-* **Repositório Local:** [SiteUTForce](file:///home/lucaschristen/Documentos/UTFPR/SiteUTForce)
+* **Repositório Local:** [SiteUTForce](file:///home/lucaschristen/dev/utfpr/SiteUTForce)
 * **Framework:** React 18 SPA (*Single Page Application*) com Vite 5.
 * **Estilização:** Tailwind CSS 3.4 (tema escuro em tons de carbono `#0b0c0e` e vermelho característico da equipe `#DF0A3B`).
 * **Internacionalização:** Suporte bilíngue nativo (*pt-BR* e *en-US*) via `react-i18next`.
@@ -62,7 +62,7 @@ A pasta `api/` contém as funções executadas nas Vercel Serverless Functions p
 ## 💻 4. Comandos de Desenvolvimento
 
 ```bash
-cd "/home/lucaschristen/Documentos/UTFPR/SiteUTForce"
+cd "/home/lucaschristen/dev/utfpr/SiteUTForce"
 
 # Instalar dependências
 npm install

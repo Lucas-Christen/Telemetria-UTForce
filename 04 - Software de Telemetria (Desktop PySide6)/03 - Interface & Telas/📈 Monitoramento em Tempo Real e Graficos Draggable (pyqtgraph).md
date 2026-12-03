@@ -23,7 +23,7 @@ tags:
 
 ## 🖥️ Visão Geral da Tela de Monitoramento
 
-A primeira aba da aplicação, [gui/main_window.py](file:///home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE/gui/main_window.py), foi projetada para oferecer visibilidade instantânea das grandezas críticas do carro enquanto ele corre na pista:
+A primeira aba da aplicação, [gui/main_window.py](file:///home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE/gui/main_window.py), foi projetada para oferecer visibilidade instantânea das grandezas críticas do carro enquanto ele corre na pista:
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────────────┐
@@ -183,7 +183,7 @@ A barra superior possui botões flutuantes para alternar temas instantaneamente:
 
 ## 💾 Persistência de Layout (`graph_layout_config.json`)
 
-As posições dos sensores podem ser persistidas no arquivo [graph_layout_config.json](file:///home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE/graph_layout_config.json):
+As posições dos sensores podem ser persistidas no arquivo [graph_layout_config.json](file:///home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE/graph_layout_config.json):
 
 ```json
 {

@@ -24,7 +24,7 @@ tags:
 
 No Gazebo Harmonic, o simulador não roda nós ROS 2 internamente. Ele possui seu próprio middleware baseado no **Ignition Transport (GZ Transport)** com serialização Protobuf (`gz.msgs`).
 
-O pacote [ros_gz_bridge](https://github.com/gazebosim/ros_gz) atua como o tradutor de alta performance entre os dois mundos. O arquivo [gazebo_gz/config/bridge.yaml](file:///home/lucaschristen/Documentos/jetbot_ros-master/gazebo_gz/config/bridge.yaml) define estritamente quais canais devem ser convertidos, garantindo **baixo overhead de CPU e latência mínima de serialização**.
+O pacote [ros_gz_bridge](https://github.com/gazebosim/ros_gz) atua como o tradutor de alta performance entre os dois mundos. O arquivo [gazebo_gz/config/bridge.yaml](file:///home/lucaschristen/dev/ros2_ws/src/jetbot_ros/gazebo_gz/config/bridge.yaml) define estritamente quais canais devem ser convertidos, garantindo **baixo overhead de CPU e latência mínima de serialização**.
 
 ```mermaid
 graph LR

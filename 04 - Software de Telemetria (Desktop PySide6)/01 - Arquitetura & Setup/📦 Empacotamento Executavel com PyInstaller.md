@@ -35,7 +35,7 @@ O empacotamento via **PyInstaller** encapsula:
 
 ## 📜 Análise do Arquivo de Especificação (`main.spec`)
 
-O projeto utiliza um arquivo declarativo de compilação [main.spec](file:///home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE/main.spec):
+O projeto utiliza um arquivo declarativo de compilação [main.spec](file:///home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE/main.spec):
 
 ```python
 # -*- mode: python ; coding: utf-8 -*-
@@ -88,7 +88,7 @@ exe = EXE(
 
 Quando um script Python é congelado em um arquivo executável pelo PyInstaller, os arquivos embutidos são descompactados em um diretório temporário dinâmico armazenado na variável global `sys._MEIPASS`.
 
-Para que o código funcione de forma idêntica tanto em desenvolvimento local quanto dentro do executável compilado, Lucas Christen implementou o helper `resource_path` em [car_monitoring_view.py](file:///home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE/gui/car_monitoring_view.py):
+Para que o código funcione de forma idêntica tanto em desenvolvimento local quanto dentro do executável compilado, Lucas Christen implementou o helper `resource_path` em [car_monitoring_view.py](file:///home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE/gui/car_monitoring_view.py):
 
 ```python
 import os
