@@ -29,9 +29,9 @@ tags:
 
 ## 📌 Informações Rápidas & Repositórios
 * **Instituição:** Universidade Tecnológica Federal do Paraná (UTFPR-PG).
-* **Repositório do Site & Chatbot:** [SiteUTForce](file:///home/lucaschristen/Documentos/UTFPR/SiteUTForce)
-* **Repositório do Software de Telemetria:** [Telemetria-Christen-UTFORCE](file:///home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE)
-* **Repositório da Plataforma Driverless:** [jetbot_ros-master](file:///home/lucaschristen/Documentos/jetbot_ros-master)
+* **Repositório do Site & Chatbot:** [SiteUTForce](file:///home/lucaschristen/dev/utfpr/SiteUTForce)
+* **Repositório do Software de Telemetria:** [Telemetria-Christen-UTFORCE](file:///home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE)
+* **Repositório da Plataforma Driverless:** [jetbot_ros-master](file:///home/lucaschristen/dev/ros2_ws/src/jetbot_ros)
 * **Competição Oficial:** Fórmula SAE Brasil (Realizada anualmente em Piracicaba/SP).
 * **Atuação de Lucas Christen:**
   * 📡 **Hardware Embarcado & Telemetria:** Arquitetura distribuída de nós CAN a 500 kbps (VDN-Front, VDN-Rear, PCU, INU com ESP32-S3 Heltec V3 e T-Beam), condicionamento analógico (divisores, filtros RC, MCP3208/ADS131M08), Blackbox Raspberry Pi e link LoRa SX1262.
@@ -143,7 +143,7 @@ graph TD
 
 ### 1. Plataforma Driverless (ROS 2 & Gazebo Harmonic)
 ```bash
-cd "/home/lucaschristen/Documentos/jetbot_ros-master"
+cd "/home/lucaschristen/dev/ros2_ws/src/jetbot_ros"
 source /opt/ros/jazzy/setup.bash
 # Executar corrida autônoma no circuito fechado com visualizador
 ros2 launch gazebo_gz/launch/jetbot.launch.py world:=track.sdf race:=true
@@ -151,13 +151,13 @@ ros2 launch gazebo_gz/launch/jetbot.launch.py world:=track.sdf race:=true
 
 ### 2. Software de Telemetria Desktop
 ```bash
-cd "/home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE"
+cd "/home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE"
 python main.py
 ```
 
 ### 3. Portal Web & Chatbot
 ```bash
-cd "/home/lucaschristen/Documentos/UTFPR/SiteUTForce"
+cd "/home/lucaschristen/dev/utfpr/SiteUTForce"
 npm run dev
 ```
 

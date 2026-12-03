@@ -32,7 +32,7 @@ tags:
 
 * **Autor & Arquiteto:** Lucas Fernandes Christen
 * **Data da Criação Inicial:** 02/01/2025 (Atualizado com proteção de IP e licença proprietária)
-* **Repositório Local:** [Telemetria-Christen-UTFORCE](file:///home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE)
+* **Repositório Local:** [Telemetria-Christen-UTFORCE](file:///home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE)
 * **Repositório GitHub:** [Lucas-Christen/Telemetria-Christen-UTFORCE](https://github.com/Lucas-Christen/Telemetria-Christen-UTFORCE)
 * **Binário Autônomo:** Executável compilado via PyInstaller disponível em `dist/main.exe`
 * **Licença:** Software Proprietário & Confidencial — Equipe UTForce E-Racing / Lucas Fernandes Christen.
@@ -110,7 +110,7 @@ O software foi concebido com uma clara separação de responsabilidades entre in
 
 ```bash
 # 1. Navegar até a raiz do projeto
-cd "/home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE"
+cd "/home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE"
 
 # 2. Criar e ativar o ambiente virtual (se necessário)
 python3 -m venv venv

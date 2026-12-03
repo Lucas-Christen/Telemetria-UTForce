@@ -33,7 +33,7 @@ tags:
 
 ## 📦 Arquivo de Dependências (`requirements.txt`)
 
-O arquivo [requirements.txt](file:///home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE/requirements.txt) mantém dependências estritas e enxutas para evitar conflitos no momento do empacotamento:
+O arquivo [requirements.txt](file:///home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE/requirements.txt) mantém dependências estritas e enxutas para evitar conflitos no momento do empacotamento:
 
 ```text
 PySide6
@@ -49,7 +49,7 @@ pyqtgraph
 
 ### 1. Clonagem e Navegação
 ```bash
-cd "/home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE"
+cd "/home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE"
 ```
 
 ### 2. Criação e Ativação do Ambiente Virtual (venv)
@@ -76,7 +76,7 @@ pip install -r requirements.txt
 
 ## 🖥️ Ciclo de Vida da Aplicação (`main.py`)
 
-O arquivo [main.py](file:///home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE/main.py) orquestra a injeção de dependências, estilização CSS global e sincronização entre threads:
+O arquivo [main.py](file:///home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE/main.py) orquestra a injeção de dependências, estilização CSS global e sincronização entre threads:
 
 ```mermaid
 sequenceDiagram

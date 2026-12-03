@@ -13,7 +13,7 @@ tags:
   - telemetria
   - chicote
   - pinagem
-  - fiação
+  - fiacao
   - sensores
   - esp32-s3
   - conectores

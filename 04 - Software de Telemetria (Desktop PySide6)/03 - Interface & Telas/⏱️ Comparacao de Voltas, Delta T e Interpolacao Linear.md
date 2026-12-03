@@ -25,7 +25,7 @@ tags:
 
 No automobilismo de competição, a melhoria de tempo de volta decorre da comparação milimétrica entre voltas do mesmo piloto ou entre pilotos distintos no mesmo trecho da pista.
 
-O módulo [ComparisonView](file:///home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE/gui/comparison_view.py) permite:
+O módulo [ComparisonView](file:///home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE/gui/comparison_view.py) permite:
 1. Selecionar qualquer combinação de sensores (ex: *Velocidade*, *Acelerador*, *G Lateral*).
 2. Selecionar até 20 voltas distintas do stint através de uma matriz de caixas de seleção.
 3. Sobrepor as séries temporais em um mesmo sistema de eixos com cores contrastantes geradas dinamicamente.
@@ -127,7 +127,7 @@ def on_mouse_moved(self, pos):
 
 ## 🏷️ Legenda Responsiva com `FlowLayout` e Troca de Cor
 
-Para acomodar um número variável de voltas e sensores sem estourar o layout da janela, Lucas Christen implementou um gerenciador de layout personalizado: o [FlowLayout](file:///home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE/gui/flow_layout.py).
+Para acomodar um número variável de voltas e sensores sem estourar o layout da janela, Lucas Christen implementou um gerenciador de layout personalizado: o [FlowLayout](file:///home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE/gui/flow_layout.py).
 
 * **Quebra automática de linha:** Os rótulos e botões fluem horizontalmente e quebram de linha dinamicamente quando a largura da janela é reduzida.
 * **Botão de Cor Individual:** Cada curva gerada recebe um botão `🔴` colorido. Ao clicar, o engenheiro pode invocar o `QColorDialog` para alterar a cor da curva em tempo real:

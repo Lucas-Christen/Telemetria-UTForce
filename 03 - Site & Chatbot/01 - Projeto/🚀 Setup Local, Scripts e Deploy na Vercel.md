@@ -31,7 +31,7 @@ Guia completo para execução local da landing page, suíte de testes com Vitest
 ## ⚡ 2. Execução Local Passo a Passo
 
 ```bash
-cd "/home/lucaschristen/Documentos/UTFPR/SiteUTForce"
+cd "/home/lucaschristen/dev/utfpr/SiteUTForce"
 
 # 1. Instalação das dependências
 npm install

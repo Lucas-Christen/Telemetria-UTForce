@@ -55,7 +55,7 @@ sequenceDiagram
 
 ## 🔬 Análise Técnica do `DataSimulator` (`data/data_simulator.py`)
 
-A classe [DataSimulator](file:///home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE/data/data_simulator.py) herda de `QObject` e gerencia seu próprio ciclo de vida dentro de uma `QThread`:
+A classe [DataSimulator](file:///home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE/data/data_simulator.py) herda de `QObject` e gerencia seu próprio ciclo de vida dentro de uma `QThread`:
 
 ```python
 from PySide6.QtCore import QObject, QThread, Signal
@@ -111,7 +111,7 @@ class DataSimulator(QObject):
 
 ## ⚙️ O Pipeline Intermediário (`data/data_processor.py`)
 
-A classe [DataProcessor](file:///home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE/data/data_processor.py) foi posicionada como a camada de negócio e filtro de dados:
+A classe [DataProcessor](file:///home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE/data/data_processor.py) foi posicionada como a camada de negócio e filtro de dados:
 
 ```python
 from PySide6.QtCore import QObject, Signal
@@ -138,7 +138,7 @@ class DataProcessor(QObject):
 
 ## 📈 Consumo e Gerenciamento de Memória na GUI
 
-Na interface gráfica ([main_window.py](file:///home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE/gui/main_window.py)), a chegada de dados aciona o slot `update_graphs_with_data`:
+Na interface gráfica ([main_window.py](file:///home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE/gui/main_window.py)), a chegada de dados aciona o slot `update_graphs_with_data`:
 
 ```python
 def update_graphs_with_data(self, sensor_data):

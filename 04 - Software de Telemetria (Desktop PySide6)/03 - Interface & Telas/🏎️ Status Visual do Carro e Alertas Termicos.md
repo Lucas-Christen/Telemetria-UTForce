@@ -28,7 +28,7 @@ Durante uma sessão de treinos livres ou prova de endurance do Fórmula SAE, os 
 * **Discos de Freio Dianteiro e Traseiro:** Chegam a mais de 400 °C em frenagens severas de final de reta.
 * **Pressão e Temperatura dos 4 Pneus:** Vitais para a aderência mecânica e balanço aerodinâmico.
 
-O módulo [CarMonitoringView](file:///home/lucaschristen/Documentos/UTFPR/Telemetria-Christen-UTFORCE/gui/car_monitoring_view.py) substitui números frios por um **gêmeo digital visual e interativo do protótipo**.
+O módulo [CarMonitoringView](file:///home/lucaschristen/dev/utfpr/Telemetria-Christen-UTFORCE/gui/car_monitoring_view.py) substitui números frios por um **gêmeo digital visual e interativo do protótipo**.
 
 ---
 

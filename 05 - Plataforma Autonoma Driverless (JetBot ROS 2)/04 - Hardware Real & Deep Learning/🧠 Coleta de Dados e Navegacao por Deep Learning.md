@@ -46,7 +46,7 @@ graph LR
 
 ## 📸 Pipeline de Coleta de Dados (`data_collection.py`)
 
-O script [jetbot_ros/data_collection.py](file:///home/lucaschristen/Documentos/jetbot_ros-master/jetbot_ros/data_collection.py) orquestra a captura de imagens durante a teleoperação manual do robô:
+O script [jetbot_ros/data_collection.py](file:///home/lucaschristen/dev/ros2_ws/src/jetbot_ros/jetbot_ros/data_collection.py) orquestra a captura de imagens durante a teleoperação manual do robô:
 
 1. **Classificação Binária (Desvio de Colisão):**
    * Salva os frames nas pastas `free/` (pista desobstruída à frente) e `blocked/` (obstáculo ou barreira de cones próxima).
@@ -64,7 +64,7 @@ ros2 launch jetbot_ros data_collection.launch.py output_dir:=~/meu_dataset/
 
 ## 🔬 O Nó de Navegação Neural (`nav_model.py`)
 
-Em operação autônoma, o nó [nav_model.py](file:///home/lucaschristen/Documentos/jetbot_ros-master/jetbot_ros/nav_model.py) subscreve o tópico de imagem da câmera e executa a inferência:
+Em operação autônoma, o nó [nav_model.py](file:///home/lucaschristen/dev/ros2_ws/src/jetbot_ros/jetbot_ros/nav_model.py) subscreve o tópico de imagem da câmera e executa a inferência:
 
 ```python
 def image_listener(self, msg):

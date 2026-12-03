@@ -14,7 +14,6 @@ tags:
   - setup
   - simulacao
 ---
-
 # 🚀 Setup do Ambiente ROS 2 Jazzy, Gazebo Harmonic e Dependências
 
 > Guia de configuração do ecossistema de robótica em Kubuntu 24.04, migração arquitetural do Gazebo Classic para o Gazebo Harmonic e fluxo de execução ágil.
@@ -39,8 +38,8 @@ O repositório upstream original (`dusty-nv/jetbot_ros`) foi desenvolvido na era
 3. **Inconsistência de Malhas 3D:** O modelo SDF original referenciava arquivos inexistentes como `Chassis_collision.dae` e `Wheel_simplified.stl`.
 
 ### A Refatoração de Lucas Christen:
-Lucas reestruturou o pipeline criando o módulo [gazebo_gz/](file:///home/lucaschristen/Documentos/jetbot_ros-master/gazebo_gz):
-* Criou um novo modelo [model.sdf](file:///home/lucaschristen/Documentos/jetbot_ros-master/gazebo_gz/models/jetbot/model.sdf) compatível com a especificação **SDF 1.9**.
+Lucas reestruturou o pipeline criando o módulo [gazebo_gz/](file:///home/lucaschristen/dev/ros2_ws/src/jetbot_ros/gazebo_gz):
+* Criou um novo modelo [model.sdf](file:///home/lucaschristen/dev/ros2_ws/src/jetbot_ros/gazebo_gz/models/jetbot/model.sdf) compatível com a especificação **SDF 1.9**.
 * Substituiu plugins antigos pelos sistemas nativos do GZ: `gz::sim::systems::DiffDrive`, `gz::sim::systems::Sensors` e sensor `gpu_lidar`.
 * Padronizou a rotação e escala ($0.001$, conversão milímetro $\to$ metro) das malhas oficiais presentes no repositório: `JetBot-v3-Chassis.dae` e `JetBot-v3-Wheel.stl`.
 * Desenvolveu uma ponte declarativa via YAML com o `ros_gz_bridge`.
@@ -70,10 +69,10 @@ source ~/.bashrc
 
 ## 🚀 Fluxo de Inicialização Direto (Sem necessidade de `colcon build`)
 
-Para maximizar a produtividade e eliminar o ciclo lento de compilação C++ durante ajustes de parâmetros de simulação, o launch principal [jetbot.launch.py](file:///home/lucaschristen/Documentos/jetbot_ros-master/gazebo_gz/launch/jetbot.launch.py) foi construído para **rodar diretamente a partir do caminho do arquivo**:
+Para maximizar a produtividade e eliminar o ciclo lento de compilação C++ durante ajustes de parâmetros de simulação, o launch principal [jetbot.launch.py](file:///home/lucaschristen/dev/ros2_ws/src/jetbot_ros/gazebo_gz/launch/jetbot.launch.py) foi construído para **rodar diretamente a partir do caminho do arquivo**:
 
 ```bash
-cd "/home/lucaschristen/Documentos/jetbot_ros-master"
+cd "/home/lucaschristen/dev/ros2_ws/src/jetbot_ros"
 
 # Carregar o ambiente do ROS
 source /opt/ros/jazzy/setup.bash

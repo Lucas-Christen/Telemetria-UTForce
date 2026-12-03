@@ -26,7 +26,7 @@ tags:
 ---
 
 ## 📌 Informações Rápidas & Repositório
-* **Repositório Local:** [SiteUTForce](file:///home/lucaschristen/Documentos/UTFPR/SiteUTForce)
+* **Repositório Local:** [SiteUTForce](file:///home/lucaschristen/dev/utfpr/SiteUTForce)
 * **Frontend:** React 18 SPA, Vite 5, Tailwind CSS 3.4, `lucide-react`, `i18next` (bilingue pt-BR / en-US).
 * **Backend:** Vercel Serverless Functions (`api/lead.js`, `api/chat-log.js`, `api/chat-feedback.js`).
 * **Banco de Dados & Storage:** PostgreSQL no Supabase com Row Level Security (RLS) estrito e bucket privado de currículos.
@@ -77,7 +77,7 @@ graph TD
 ## ⚡ Comandos Rápidos de Desenvolvimento
 
 ```bash
-cd "/home/lucaschristen/Documentos/UTFPR/SiteUTForce"
+cd "/home/lucaschristen/dev/utfpr/SiteUTForce"
 
 # 1. Iniciar servidor local Vite (porta 5173)
 npm run dev

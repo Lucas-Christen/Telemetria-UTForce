@@ -22,7 +22,7 @@ tags:
 
 ## 🎯 Arquitetura do Arquivo de Launch
 
-O arquivo [gazebo_gz/launch/jetbot.launch.py](file:///home/lucaschristen/Documentos/jetbot_ros-master/gazebo_gz/launch/jetbot.launch.py) consolida em um único ponto de entrada toda a orquestração do ecossistema de simulação:
+O arquivo [gazebo_gz/launch/jetbot.launch.py](file:///home/lucaschristen/dev/ros2_ws/src/jetbot_ros/gazebo_gz/launch/jetbot.launch.py) consolida em um único ponto de entrada toda a orquestração do ecossistema de simulação:
 
 ```mermaid
 graph TD
@@ -48,7 +48,7 @@ O script declara 7 argumentos flexíveis via `DeclareLaunchArgument`:
 | **`world`** | `jetbot_empty.sdf` | String | Arquivo de mundo localizado na pasta `gazebo_gz/worlds/` (ex: `track.sdf`, `monaco.sdf`, `maze.sdf`). |
 | **`rviz`** | `true` | Booleano | Se verdadeiro, abre o RViz2 com o perfil pré-configurado de sensores. |
 | **`gui`** | `true` | Booleano | Se falso, roda o Gazebo em modo **headless** (`-s`), economizando CPU/GPU para treinos rápidos. |
-| **`race`** | `false` | Booleano | Se verdadeiro, inicializa o nó autônomo de corrida [race_follower.py](file:///home/lucaschristen/Documentos/jetbot_ros-master/gazebo_gz/scripts/race_follower.py). |
+| **`race`** | `false` | Booleano | Se verdadeiro, inicializa o nó autônomo de corrida [race_follower.py](file:///home/lucaschristen/dev/ros2_ws/src/jetbot_ros/gazebo_gz/scripts/race_follower.py). |
 | **`min_lap_distance`** | `10.0` | Float | Distância mínima em metros para validar uma volta fechada via odometria. |
 | **`v_max`** | `0.8` | Float | Limite de velocidade linear máxima do robô durante a corrida ($0.8\text{ m/s} \approx 2.88\text{ km/h}$). |
 | **`v_start`** | `0.3` | Float | Velocidade linear inicial de exploração na primeira volta da pista ($0.3\text{ m/s}$). |

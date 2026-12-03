@@ -25,7 +25,7 @@ tags:
 
 No regulamento do **Formula Student Driverless (FSD)**, o traçado da prova dinâmica é **completamente desconhecido** até o momento da largada. Se os algoritmos de controle forem testados em apenas uma pista fixa, eles sofrerão sobreajuste (*overfitting*).
 
-O script [gazebo_gz/scripts/gen_track.py](file:///home/lucaschristen/Documentos/jetbot_ros-master/gazebo_gz/scripts/gen_track.py) resolve esse problema gerando instantaneamente infinitas variações de autódromos fechados com paredes delimitadoras, largada alinhada, rampas e aberturas controladas.
+O script [gazebo_gz/scripts/gen_track.py](file:///home/lucaschristen/dev/ros2_ws/src/jetbot_ros/gazebo_gz/scripts/gen_track.py) resolve esse problema gerando instantaneamente infinitas variações de autódromos fechados com paredes delimitadoras, largada alinhada, rampas e aberturas controladas.
 
 ---
 
@@ -92,7 +92,7 @@ Com o argumento `--elevation H` ($H > 0$), a pista deixa de ser plana e ganha de
 ## ⚡ Comandos para Geração de Pistas
 
 ```bash
-cd "/home/lucaschristen/Documentos/jetbot_ros-master/gazebo_gz/scripts"
+cd "/home/lucaschristen/dev/ros2_ws/src/jetbot_ros/gazebo_gz/scripts"
 
 # 1. Pista aleatória padrão (Seed 1, largura 1.2m, 4 aberturas):
 python3 gen_track.py --seed 1 --width 1.2 --openings 4 --out ../worlds/track.sdf

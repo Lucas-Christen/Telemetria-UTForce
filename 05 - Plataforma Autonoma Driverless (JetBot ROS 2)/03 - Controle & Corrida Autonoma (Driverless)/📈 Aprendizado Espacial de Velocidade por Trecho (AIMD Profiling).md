@@ -11,7 +11,7 @@ tags:
   - controle-longitudinal
   - frenagem-antecipada
   - perfil-de-velocidade
-  - cinemática
+  - cinematica
 ---
 
 # 📈 Aprendizado Espacial de Velocidade por Trecho (AIMD Profiling)
@@ -24,7 +24,7 @@ tags:
 
 Na prova de *Trackdrive* do Formula Student Driverless, o protótipo percorre 10 voltas consecutivas. Na **1ª volta**, a pista é desconhecida e o veículo deve andar cautelosamente para mapear o terreno. A partir da **2ª volta**, o carro deve acelerar progressivamente nas retas e frear com precisão nas curvas para baixar o tempo de volta.
 
-Lucas Christen implementou o **Aprendizado Espacial de Nível 1** em [race_follower.py](file:///home/lucaschristen/Documentos/jetbot_ros-master/gazebo_gz/scripts/race_follower.py), combinando:
+Lucas Christen implementou o **Aprendizado Espacial de Nível 1** em [race_follower.py](file:///home/lucaschristen/dev/ros2_ws/src/jetbot_ros/gazebo_gz/scripts/race_follower.py), combinando:
 1. Discretização espacial da pista em segmentos fixos de $0.5\text{ metros}$.
 2. Heurística **AIMD** (*Additive Increase Multiplicative Decrease*) adaptada do controle de congestionamento de redes.
 3. Propagação retroativa de desaceleração (*Backwards Braking Pass*).

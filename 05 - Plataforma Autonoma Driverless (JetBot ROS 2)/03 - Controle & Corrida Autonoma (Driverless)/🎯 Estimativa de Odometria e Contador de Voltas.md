@@ -36,7 +36,7 @@ Para superar essa limitação, Lucas Christen projetou um **Mecanismo Duplo e Re
 
 ## 🔄 Mecanismo Duplo de Gatilho de Volta
 
-O callback `on_odom` avalia dois critérios mutuamente independentes em cada leitura da mensagem [nav_msgs/Odometry](file:///home/lucaschristen/Documentos/jetbot_ros-master/gazebo_gz/scripts/race_follower.py):
+O callback `on_odom` avalia dois critérios mutuamente independentes em cada leitura da mensagem [nav_msgs/Odometry](file:///home/lucaschristen/dev/ros2_ws/src/jetbot_ros/gazebo_gz/scripts/race_follower.py):
 
 ```mermaid
 graph TD
